@@ -6,7 +6,7 @@
 <title>maxGPS</title>
 <meta name="description" content="A GPS device for windsurfers that shows your speed, scores your runs and helps you close an alpha.">
 <link rel="icon" href="images/icon.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <header class="top"><nav class="in" aria-label="Main">
@@ -18,34 +18,40 @@
 <div class="stack"><h1>Know your speed before you leave the water</h1>
 <p class="lead">maxGPS is a GPS device for windsurfers and other speed sailors. It shows your speed in big numbers, scores your runs as you ride, and helps you close an alpha while you are still in it.</p>
 <a class="button" href="interest.html">I'm interested</a></div>
-<img class="screen" src="images/screen-speed.png" width="600" height="450" alt="The device's speed screen showing 26.6 knots">
+<img class="screen" src="images/screen-speed.png?v=2" width="600" height="450" alt="The device's speed screen showing 28.4 knots">
 </div><svg class="wave" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path fill="#00808a" d="M0 60C200 10 380 100 620 56S1020 20 1200 62V120H0Z"/><path fill="#003338" d="M0 88C240 50 430 116 700 84S1060 58 1200 92V120H0Z"/></svg></section>
 
 <section class="band" id="alpha"><div class="in two">
 <div class="stack"><h2>It steers you through the gybe</h2>
-<p class="lead">An alpha is a run of up to 500 m with a gybe in it that ends within 50 m of its start. That is hard to judge from the board. So for the last 200 m, the device shows which way to steer, and by how much.</p>
-<div class="range"><label for="gybe">Slide through a gybe</label><input id="gybe" type="range" min="0" max="8" value="5"></div>
-<p class="say" id="say" aria-live="polite">Back on course. Hold it.</p></div>
-<img class="screen" id="frame" src="images/gybe-10.png" width="600" height="450" alt="The device's alpha helper">
+<p class="lead">An alpha is a run of up to 500 m with a gybe in it that ends within 50 m of its start. That is hard to judge from the board. So for the last 200 m, the device fills its screen with how far you have to go, how wide your gate is, and an arrow to steer by. The further off you are, the bigger the arrow.</p>
+<div class="range"><label for="gybe">Slide through a gybe</label><input id="gybe" type="range" min="0" max="8" value="4"></div>
+<p class="say" id="say" aria-live="polite">Inside 50 m now. This alpha would count.</p></div>
+<img class="screen" id="frame" src="images/gybe-5.png" width="600" height="450" alt="The device's alpha helper">
 </div></section>
 
 <section class="band sea" id="how"><div class="in"><h2>How it works</h2>
 <ol class="steps">
 <li><h3>Go out</h3><p>The device starts recording by itself once it has a good GPS fix.</p></li>
-<li><h3>Ride</h3><p>Your speed fills the screen. Press the side button for the next screen, or press twice to go back.</p></li>
-<li><h3>Come back</h3><p>Open the maxGPS Companion iOS App near the device and download your rides over Bluetooth.</p></li>
-<li><h3>Look closer</h3><p>See the ride on a map, find your best runs, and share the file.</p></li>
+<li><h3>Ride</h3><p>Your speed fills the screen. Swipe for the next screen, or press the side button. Press it twice to go back.</p></li>
+<li><h3>Come back</h3><p>Open the maxGPS Companion iOS App near the device. It shows your new rides with their results, and you download the ones you want over Bluetooth.</p></li>
+<li><h3>Look closer</h3><p>See the ride on a map, tap your best runs, and share the file.</p></li>
 </ol></div></section>
 
 <section class="band" id="screens"><div class="in"><h2>A screen for every question</h2>
 <p class="lead" style="margin-top:14px">Choose in the maxGPS Companion iOS App which ones to show. These pictures come from the device's own software during a simulated ride.</p>
-<div class="grid"><figure><img class="screen" src="images/screen-stats.png" width="600" height="450" loading="lazy" alt="List of best speeds"><figcaption><b>Session stats</b>Your best 2 s, 5 × 10 s, 250 m, 500 m, nautical mile and alpha so far.</figcaption></figure><figure><img class="screen" src="images/screen-tops.png" width="600" height="450" loading="lazy" alt="Table with the five best speeds in six categories"><figcaption><b>Top five</b>The five best results in each category, side by side.</figcaption></figure><figure><img class="screen" src="images/screen-alpha.png" width="600" height="450" loading="lazy" alt="Drawing of a gybe with its gate"><figcaption><b>Last alpha</b>The shape of your last gybe, where you were slowest, and how wide the gate was.</figcaption></figure><figure><img class="screen" src="images/screen-track.png" width="600" height="450" loading="lazy" alt="Track of the ride from its start"><figcaption><b>Track</b>Where you went, colored by speed.</figcaption></figure><figure><img class="screen" src="images/screen-graph.png" width="600" height="450" loading="lazy" alt="Graph of the speed over five minutes"><figcaption><b>Speed graph</b>The last five minutes at a glance.</figcaption></figure><figure><img class="screen" src="images/screen-compass.png" width="600" height="450" loading="lazy" alt="Compass with an arrow to the start"><figcaption><b>Compass</b>Your course, and the way back to where you started.</figcaption></figure><figure><img class="screen" src="images/screen-lastrun.png" width="600" height="450" loading="lazy" alt="Average, top speed, distance and time of a run"><figcaption><b>Last run</b>How the run you just finished compares with your best.</figcaption></figure><figure><img class="screen" src="images/screen-satellites.png" width="600" height="450" loading="lazy" alt="Sky map of satellites"><figcaption><b>Satellites</b>Which satellites the device is using.</figcaption></figure></div></div></section>
+<div class="grid"><figure><img class="screen" src="images/screen-stats.png?v=2" width="600" height="450" loading="lazy" alt="List of best speeds"><figcaption><b>Session stats</b>Your best 2 s, 5&nbsp;×&nbsp;10&nbsp;s, 250 m, 500 m, nautical mile and alpha so far.</figcaption></figure><figure><img class="screen" src="images/screen-summary.png?v=2" width="600" height="450" loading="lazy" alt="Average, top speed, distance, runs, gybes and time of the session"><figcaption><b>Summary</b>Your session so far, with every run and gybe counted.</figcaption></figure><figure><img class="screen" src="images/screen-tops.png?v=2" width="600" height="450" loading="lazy" alt="Table with the five best speeds in six categories"><figcaption><b>Top five</b>The five best results in each category, side by side.</figcaption></figure><figure><img class="screen" src="images/screen-alpha.png?v=2" width="600" height="450" loading="lazy" alt="Drawing of a gybe with its gate"><figcaption><b>Last alpha</b>The shape of your last gybe, where you were slowest, and how wide the gate was.</figcaption></figure><figure><img class="screen" src="images/screen-track.png?v=2" width="600" height="450" loading="lazy" alt="Track of the ride from its start"><figcaption><b>Track</b>Where you went, colored by speed.</figcaption></figure><figure><img class="screen" src="images/screen-graph.png?v=2" width="600" height="450" loading="lazy" alt="Graph of the speed over five minutes"><figcaption><b>Speed graph</b>The last five minutes at a glance.</figcaption></figure><figure><img class="screen" src="images/screen-compass.png?v=2" width="600" height="450" loading="lazy" alt="Compass with an arrow to the start"><figcaption><b>Compass</b>Your course, and the way back to where you started.</figcaption></figure><figure><img class="screen" src="images/screen-lastrun.png?v=2" width="600" height="450" loading="lazy" alt="Average, top speed, distance and time of a run"><figcaption><b>Last run</b>How the run you just finished compares with your best.</figcaption></figure><figure><img class="screen" src="images/screen-satellites.png?v=2" width="600" height="450" loading="lazy" alt="Sky map of satellites"><figcaption><b>Satellites</b>Which satellites the device is using.</figcaption></figure></div></div></section>
 
 <section class="band sea" id="app"><div class="in two">
 <div class="stack"><h2>The maxGPS Companion iOS App</h2>
-<p class="lead">Every ride on a map, with its distance, top speed and best results. Tap a run to see where it was and how your speed changed along it.</p>
-<p class="lead">The app also sets up the device: units, screens, background picture and alpha helper. It can update the device's software too.</p></div>
-<img class="phone" src="images/app-session.jpg?v=2" width="760" height="1651" loading="lazy" alt="The maxGPS Companion iOS App showing a real windsurf session on a map with its results">
+<p class="lead">Every ride on a map, with your best 2 s, 5&nbsp;×&nbsp;10&nbsp;s, distances and alpha, and your runs and gybes counted. Tap a result to see where it was and how your speed changed along it.</p>
+<ul class="list">
+<li><b>Fast downloads.</b> The device packs each ride much smaller before sending it, and nothing is lost.</li>
+<li><b>Your records and your gear.</b> Your best results over all your rides, and what you rode each time.</li>
+<li><b>The device, set up your way.</b> Choose its name, units, screens, background picture and alpha helper.</li>
+<li><b>Updates over Bluetooth.</b> The app installs new software on the device, without a cable.</li>
+<li><b>Your language.</b> English, Russian, German or Dutch.</li>
+</ul></div>
+<div class="phones"><img class="phone" src="images/app-session.jpg?v=3" width="760" height="1651" loading="lazy" alt="The maxGPS Companion iOS App showing a real windsurf session on a map with its results"><img class="phone" src="images/app-run.jpg" width="760" height="1651" loading="lazy" alt="The fastest 500 m of the same session on the map, with its speed graph"></div>
 </div></section>
 
 <section class="band" id="details"><div class="in"><h2>The hardware</h2>
@@ -68,13 +74,12 @@
 <script>
 {
   // Real screens of one simulated gybe
-  const steps = [["04","The gybe is done. Now back to the start."],["05","A bit too wide. Steer right."],["06","Inside the gate."],["08","Drifting out. Steer right."],
-["09","Still too wide. Keep steering right."],
-    ["10","Back on course. Hold it."],["12","Looking good."],["14","Almost there."],["16","Done. The alpha counts."]];
+  const steps = ["The gybe came out too wide. Steer right.", "Still too wide. Keep steering right.", "Closing in. Keep going.", "Only 2 m too wide now.", "Inside 50 m now. This alpha would count.",
+    "Looking good.", "Almost there.", "Just a few meters.", "Done. The alpha counts: 45 m wide, at 23.83 knots."];
   const slider = document.getElementById("gybe"), frame = document.getElementById("frame"), say = document.getElementById("say");
-  const src = n => `images/gybe-${n}.png`;
-  steps.forEach(([n]) => new Image().src = src(n));
-  const show = () => { const [n, text] = steps[slider.value]; frame.src = src(n); say.textContent = text; slider.setAttribute("aria-valuetext", text); };
+  const src = i => `images/gybe-${i + 1}.png`;
+  steps.forEach((_, i) => new Image().src = src(i));
+  const show = () => { const i = Number(slider.value), text = steps[i]; frame.src = src(i); say.textContent = text; slider.setAttribute("aria-valuetext", text); };
   slider.addEventListener("input", show);
   show();
 }
